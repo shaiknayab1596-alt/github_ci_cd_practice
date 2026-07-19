@@ -10,4 +10,8 @@
 7. git remote add origin
 8. git push -u origin main
 9. sign in and authorize account
+10. create a github workflow
+
+
+
 """"
